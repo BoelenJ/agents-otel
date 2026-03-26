@@ -1,0 +1,13 @@
+langchain
+langchain-openai
+python-dotenv
+langchain-azure-ai[opentelemetry]
+azure-identity
+azure-monitor-opentelemetry
+opentelemetry-instrumentation-langchain
+opentelemetry-sdk
+opentelemetry-exporter-otlp
+azure-monitor-opentelemetry-exporter
+langsmith[otel]
+agent-framework==1.0.0rc5
+azure-ai-projects
